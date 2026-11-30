@@ -20,25 +20,30 @@ st.markdown("""
 <style>
 
     /* Thanh điều hướng chiếm toàn bộ chiều rộng */
-    .stTabs [data-baseweb="tab-list"] {
-        display: flex;
-        width: 100%;
-        gap: 0;
+    .stTabs [role="tablist"] {
+        display: flex !important;
+        width: 100% !important;
+        gap: 0 !important;
     }
 
-    /* Chia đều chiều rộng cho 4 chức năng */
-    .stTabs [data-baseweb="tab"] {
-        flex: 1;
-        justify-content: center;
-        text-align: center;
-        height: 50px;
-        padding: 10px 8px;
+    /* Chia đều chiều rộng cho 4 tab */
+    .stTabs [role="tab"] {
+        flex: 1 1 0 !important;
+        min-width: 0 !important;
+        display: flex !important;
+        justify-content: center !important;
+        align-items: center !important;
+        text-align: center !important;
+        height: 55px !important;
+        padding: 12px 8px !important;
+        box-sizing: border-box !important;
     }
 
     /* Điều chỉnh kích thước chữ */
-    .stTabs [data-baseweb="tab"] p {
-        font-size: 16px;
-        font-weight: 500;
+    .stTabs [role="tab"] p {
+        font-size: 16px !important;
+        font-weight: 600 !important;
+        text-align: center !important;
     }
 
 </style>
